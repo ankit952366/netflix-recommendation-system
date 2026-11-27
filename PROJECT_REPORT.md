@@ -1,7 +1,7 @@
 # Project Report: Netflix Recommendation System
 
-**Intern:** [Your name]  
-**Program / Company:** [Internship program or company]  
+**Intern:** Ankit Kumar  
+**Program:** Machine Learning Internship — Task 1  
 **Task:** Task 1 — Netflix Recommendation System  
 **Date:** 27 November 2026
 
@@ -76,6 +76,6 @@ Suggested filenames: `01_project_files.png`, `02_setup.png`, `03_recommendations
 
 ## 10. Final submission steps
 
-1. Confirm the Kaggle source and CC0 listing are acceptable for the internship submission.
-2. Capture screenshots and replace author/program/date placeholders.
-3. Connect the folder to the intended GitHub repository, review visibility and data terms, then push and share the repository link through the required channel.
+1. Confirm the Kaggle source and CC0 listing meet your internship's dataset requirements.
+2. Capture screenshots if the internship requires image evidence.
+3. Share the public repository link with the internship contact through the required channel.

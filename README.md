@@ -88,9 +88,9 @@ On the included snapshot, the reproducible 100-query, top-10 run reports 8,807 c
 - [x] Add the Kaggle catalog snapshot and record its source/license and row count.
 - [x] Install dependencies and run a recommendation against an included title.
 - [x] Run `--evaluate`; include the JSON output and summarize its values in the report.
-- [ ] Capture the requested screenshots (instructions are in `PROJECT_REPORT.md`).
-- [ ] Replace the report's author/course placeholders and pending items with verified details.
-- [ ] Connect this prepared local project to the intended internship GitHub repository, review its visibility, then push the final files.
+- [ ] Capture screenshot files if your internship requires them; instructions are in `PROJECT_REPORT.md`.
+- [x] Fill the report with available author, date, dataset, and evaluation details.
+- [x] Create the public GitHub repository and upload the project files.
 
 ## License
 
