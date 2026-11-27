@@ -21,6 +21,7 @@ netflix_recommendation_system/
 ├── requirements.txt        # Python dependencies
 ├── README.md               # Setup, use, and project notes
 ├── PROJECT_REPORT.md       # Internship report draft
+├── SUBMISSION_GUIDE.md     # Quick submission checklist and commands
 ├── evaluation_report.json  # Reproducible metadata diagnostics for included data
 ├── .gitignore
 └── Dataset.csv             # Kaggle Netflix catalog snapshot (CC0 listing)
