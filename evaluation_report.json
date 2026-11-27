@@ -1,0 +1,21 @@
+{
+  "evaluation_type": "metadata-based descriptive diagnostics; not a user-preference accuracy test",
+  "catalog_rows": 8807,
+  "queries_sampled": 100,
+  "top_k": 10,
+  "mean_top_k_cosine_similarity": 0.4847,
+  "mean_intra_list_diversity": 0.519,
+  "catalog_coverage": 0.0949,
+  "unique_titles": 8806,
+  "duplicate_title_rows": 12,
+  "missing_required_values_before_feature_fill": {
+    "title": 0,
+    "type": 0,
+    "director": 2634,
+    "country": 831,
+    "rating": 4,
+    "listed_in": 0
+  },
+  "seed": 42,
+  "interpretation": "Higher similarity means closer metadata overlap. Diversity is 1 minus mean pairwise cosine similarity; neither measures whether viewers will like a title."
+}
